@@ -1,0 +1,36 @@
+/* laporan */
+.ringkas-laporan { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 18px; }
+.stat { padding: 14px 16px; border: 1px solid var(--garis); border-radius: 12px; background: var(--putih); }
+.stat small { display: block; font-size: 12px; color: var(--abu); }
+.stat b { display: block; margin-top: 4px; font-size: 20px; font-weight: 600; }
+.stat.sorot { border-color: var(--aksen); }
+.stat.sorot b { color: var(--aksen); }
+
+.dua-laporan { display: grid; grid-template-columns: 1.3fr 1fr; gap: 16px; margin-bottom: 16px; }
+
+.grafik { display: flex; align-items: flex-end; gap: 12px; height: 190px; padding-top: 22px; border-bottom: 1px solid var(--garis); }
+.kolom-g { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; min-width: 0; }
+.kolom-g i { display: block; width: 70%; max-width: 42px; min-height: 2px; border-radius: 5px 5px 0 0; background: var(--aksen); transition: height 0.4s; }
+.kolom-g.kosong i { background: var(--garis); }
+.kolom-g span { margin-bottom: 4px; font-size: 10px; color: var(--abu); white-space: nowrap; }
+.label-g { display: flex; gap: 12px; margin-top: 6px; }
+.label-g span { flex: 1; text-align: center; font-size: 11px; color: var(--abu); }
+
+.baris-kat { margin-bottom: 12px; font-size: 13px; }
+.baris-kat div { display: flex; justify-content: space-between; margin-bottom: 4px; }
+.baris-kat .batang { height: 8px; border-radius: 100px; background: #eee8df; overflow: hidden; }
+.baris-kat .batang i { display: block; height: 100%; border-radius: 100px; background: var(--hitam); }
+
+.daftar-laporan { display: flex; flex-direction: column; font-size: 13px; }
+.daftar-laporan li { display: flex; align-items: center; gap: 10px; padding: 9px 0; border-top: 1px solid var(--garis); }
+.daftar-laporan li:first-child { border-top: none; }
+.daftar-laporan img { width: 34px; height: 42px; border-radius: 5px; object-fit: cover; object-position: top; }
+.daftar-laporan span { flex: 1; min-width: 0; }
+.daftar-laporan small { display: block; color: var(--abu); font-size: 11px; }
+.daftar-laporan a { margin-left: auto; font-size: 12px; color: var(--aksen); text-decoration: underline; }
+.kosong-kecil { padding: 14px 0; font-size: 13px; color: var(--abu); }
+
+@media (max-width: 860px) {
+  .ringkas-laporan { grid-template-columns: 1fr 1fr; }
+  .dua-laporan { grid-template-columns: 1fr; }
+}

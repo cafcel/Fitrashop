@@ -1,0 +1,34 @@
+/* katalog dan stok */
+.tabel-bungkus { overflow-x: auto; border: 1px solid var(--garis); border-radius: 12px; background: var(--putih); }
+.tabel-produk { width: 100%; border-collapse: collapse; font-size: 13px; }
+.tabel-produk th { padding: 11px 14px; background: var(--krem); text-align: left; font-size: 11px; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; color: var(--abu); white-space: nowrap; }
+.tabel-produk td { padding: 12px 14px; border-top: 1px solid var(--garis); vertical-align: middle; }
+.tabel-produk tr.menipis { background: #fffaf3; }
+.tabel-produk tr.habis { background: #fdf3f2; }
+
+.sel-produk { display: flex; align-items: center; gap: 12px; min-width: 220px; }
+.sel-produk img { width: 44px; height: 54px; border-radius: 6px; object-fit: cover; object-position: top; }
+.sel-produk b { display: block; font-weight: 500; font-size: 14px; }
+.sel-produk small { color: var(--abu); font-size: 11px; }
+
+.harga-sel b { font-weight: 600; }
+.harga-sel small { display: block; color: var(--abu); text-decoration: line-through; font-size: 11px; }
+
+.tabel-produk .stepper input { pointer-events: auto; }
+.tabel-produk .stepper input::-webkit-inner-spin-button { display: none; }
+
+.aksi-sel { display: flex; flex-wrap: wrap; gap: 6px; }
+.aksi-sel button { padding: 6px 12px; border: 1px solid var(--garis); border-radius: 6px; background: var(--putih); font: inherit; font-size: 12px; transition: all 0.2s; }
+.aksi-sel button:hover { border-color: var(--hitam); }
+.aksi-sel .restock { background: var(--hitam); border-color: var(--hitam); color: var(--putih); }
+.aksi-sel .hapus:hover { border-color: #c0392b; color: #c0392b; }
+
+/* form */
+.pilih-warna { display: flex; flex-wrap: wrap; gap: 6px; }
+.pilih-warna label { display: flex; align-items: center; gap: 6px; margin: 0; padding: 5px 12px 5px 8px; border: 1px solid var(--garis); border-radius: 100px; font-weight: 400; cursor: pointer; }
+.pilih-warna input { width: auto; padding: 0; accent-color: var(--aksen); }
+.pilih-warna i { width: 12px; height: 12px; border-radius: 50%; border: 1px solid var(--garis); }
+
+.baris-foto { display: flex; align-items: center; gap: 12px; }
+.baris-foto img { width: 56px; height: 70px; border-radius: 6px; object-fit: cover; object-position: top; border: 1px solid var(--garis); }
+.baris-foto input { padding: 7px; }
