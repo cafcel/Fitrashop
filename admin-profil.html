@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Admin - Admin FITRA SHOP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/umum.css">
+  <link rel="stylesheet" href="css/admin-umum.css">
+  <link rel="stylesheet" href="css/admin-profil.css">
+</head>
+<body data-menu="profil">
+  <div class="admin-app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="admin-isi">
+      <header class="topbar" id="topbar"></header>
+      <main class="admin-main">
+        <div class="kepala-halaman">
+          <div>
+            <p class="eyebrow">Panel Admin</p>
+            <h1>Profil Admin</h1>
+            <p>Kelola identitas admin dan jadwal shift operasional butik FITRA SHOP.</p>
+          </div>
+        </div>
+
+        <section class="kartu-a profil-atas">
+          <span class="avatar besar" id="p-avatar"></span>
+          <div class="profil-teks">
+            <div class="nama-baris"><h2 id="p-nama"></h2><span class="lencana hijau">Aktif</span></div>
+            <p id="p-jabatan"></p>
+            <small id="p-shift"></small>
+            <div class="profil-aksi">
+              <button type="button" class="tombol tombol-hitam tombol-s" id="edit-profil">Edit Profil</button>
+              <button type="button" class="tombol tombol-garis tombol-s" id="keluar-profil">Keluar</button>
+            </div>
+          </div>
+        </section>
+
+        <div class="dua-profil">
+          <section class="kartu-a">
+            <h2>Informasi Kontak</h2>
+            <p class="sub">Data internal butik</p>
+            <dl class="info-profil" id="info-profil"></dl>
+          </section>
+          <section class="kartu-a">
+            <h2>Ringkasan Hari Ini</h2>
+            <p class="sub">Aktivitas pesanan dan stok</p>
+            <dl class="info-profil" id="ringkas-hari"></dl>
+          </section>
+        </div>
+  </main>
+    </div>
+  </div>
+
+  <div class="modal" id="modal-profil" hidden>
+    <form class="modal-isi" id="form-profil" novalidate>
+      <h2>Edit Profil</h2>
+      <div class="field"><label for="e-nama">Nama</label><input type="text" id="e-nama"><p class="pesan-error"></p></div>
+      <div class="field"><label for="e-jabatan">Jabatan</label><input type="text" id="e-jabatan"><p class="pesan-error"></p></div>
+      <div class="dua-kolom-a">
+        <div class="field"><label for="e-email">Email</label><input type="email" id="e-email"><p class="pesan-error"></p></div>
+        <div class="field"><label for="e-telepon">Telepon</label><input type="tel" id="e-telepon"><p class="pesan-error"></p></div>
+      </div>
+      <div class="field"><label for="e-lokasi">Lokasi</label><input type="text" id="e-lokasi"><p class="pesan-error"></p></div>
+      <div class="field"><label for="e-shift">Shift aktif</label><input type="text" id="e-shift"><p class="pesan-error"></p></div>
+      <div class="modal-aksi">
+        <button type="button" class="tombol tombol-garis tombol-s" data-tutup>Batal</button>
+        <button type="submit" class="tombol tombol-hitam tombol-s">Simpan</button>
+      </div>
+    </form>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/fungsi-pesanan.js"></script>
+  <script src="js/fungsi-admin.js"></script>
+  <script src="js/admin-layout.js"></script>
+  <script src="js/admin-profil.js"></script>
+</body>
+</html>

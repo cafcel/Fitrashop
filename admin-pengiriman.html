@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pengiriman - Admin FITRA SHOP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/umum.css">
+  <link rel="stylesheet" href="css/admin-umum.css">
+  <link rel="stylesheet" href="css/admin-pengiriman.css">
+</head>
+<body data-menu="pengiriman">
+  <div class="admin-app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="admin-isi">
+      <header class="topbar" id="topbar"></header>
+      <main class="admin-main">
+        <div class="kepala-halaman">
+          <div>
+            <p class="eyebrow">Panel Admin</p>
+            <h1>Pengiriman & Status Pesanan</h1>
+            <p>Atur estimasi tiba, ongkos kirim, dan ubah status pesanan. Pelanggan langsung melihat perubahannya.</p>
+          </div>
+        </div>
+
+        <section class="kartu-a bagian">
+          <h2>Estimasi & Ongkos Kirim</h2>
+          <p class="sub">Berlaku untuk pesanan baru di halaman checkout.</p>
+          <form id="form-kirim" novalidate>
+            <div class="tabel-bungkus">
+              <table class="tabel-kirim">
+                <thead><tr><th>Opsi</th><th>Estimasi (hari)</th><th>Ongkos (Rp)</th><th>Pelanggan melihat</th></tr></thead>
+                <tbody id="isi-kirim"></tbody>
+              </table>
+            </div>
+            <p class="pesan-error" id="error-kirim"></p>
+            <button type="submit" class="tombol tombol-hitam tombol-s">Simpan Pengaturan</button>
+          </form>
+        </section>
+
+        <section class="kartu-a bagian">
+          <div class="baris-pilih">
+            <div>
+              <h2>Ubah Status Pesanan</h2>
+              <p class="sub">Pilih pesanan yang pembayarannya sudah dikonfirmasi.</p>
+            </div>
+            <select id="pilih-pesanan" aria-label="Pilih pesanan"></select>
+          </div>
+
+          <div class="kosong-admin" id="tidak-ada" hidden>Belum ada pesanan yang bisa diubah. Konfirmasi pembayaran dulu di <a href="admin-pesanan.html" class="tautan-a">Pesanan Masuk</a>.</div>
+
+          <div class="isi-kelola" id="isi-kelola" hidden>
+            <div>
+              <div class="ringkas-pesanan" id="ringkas-pesanan"></div>
+              <ol class="garis-a" id="garis-a"></ol>
+            </div>
+
+            <form class="form-status" id="form-status" novalidate>
+              <h3>Ubah Status</h3>
+              <p class="peringatan" id="peringatan" hidden></p>
+              <div class="field">
+                <label for="status-baru">Status baru</label>
+                <select id="status-baru"></select>
+              </div>
+              <div class="field">
+                <label for="catatan">Catatan progres (opsional)</label>
+                <textarea id="catatan" rows="3" placeholder="Contoh: Pakaian sudah dikemas rapi"></textarea>
+              </div>
+              <div class="dua-kolom-a">
+                <div class="field">
+                  <label for="tiba-dari">Estimasi tiba dari</label>
+                  <input type="date" id="tiba-dari">
+                </div>
+                <div class="field">
+                  <label for="tiba-sampai">Sampai</label>
+                  <input type="date" id="tiba-sampai">
+                </div>
+              </div>
+              <p class="pesan-error" id="error-status"></p>
+              <button type="submit" class="tombol tombol-hitam" id="simpan-status">Simpan Perubahan</button>
+            </form>
+          </div>
+        </section>
+  </main>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/fungsi-pesanan.js"></script>
+  <script src="js/fungsi-admin.js"></script>
+  <script src="js/admin-layout.js"></script>
+  <script src="js/admin-pengiriman.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masuk Admin - FITRA SHOP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/umum.css">
+  <link rel="stylesheet" href="css/admin-login.css">
+</head>
+<body class="halaman-admin-login">
+  <main class="kartu-login">
+    <a href="index.html" class="logo-login">FITRA SHOP<small>Panel Admin</small></a>
+    <h1>Masuk Admin</h1>
+    <p class="deskripsi">Kelola pesanan, stok pakaian, dan pengiriman butik.</p>
+
+    <form id="form-admin" novalidate>
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="admin@fitrashop.com">
+        <p class="pesan-error"></p>
+      </div>
+      <div class="field">
+        <label for="sandi">Kata sandi</label>
+        <input type="password" id="sandi" placeholder="Masukkan kata sandi">
+        <p class="pesan-error"></p>
+      </div>
+      <p class="pesan-error" id="error-umum"></p>
+      <button type="submit" class="tombol tombol-hitam">Masuk</button>
+    </form>
+
+    <div class="info-demo">
+      <b>Akun admin contoh</b>
+      <span>Email: admin@fitrashop.com</span>
+      <span>Sandi: admin123</span>
+    </div>
+    <a href="login.html" class="kembali">Masuk sebagai pelanggan</a>
+  </main>
+
+  <script src="js/fungsi-admin.js"></script>
+  <script src="js/admin-login.js"></script>
+</body>
+</html>

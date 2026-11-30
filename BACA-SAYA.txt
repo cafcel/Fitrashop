@@ -1,0 +1,50 @@
+FITRASHOP - struktur file
+
+Setiap halaman punya CSS dan JS sendiri (nama sama dengan halamannya).
+Hanya hal yang dipakai banyak halaman dipisah ke file "umum / fungsi".
+
+Halaman      CSS               JS
+index        index.css         index.js
+beranda      beranda.css       beranda.js
+katalog      katalog.css       katalog.js
+produk       produk.css        produk.js
+keranjang    keranjang.css     keranjang.js
+checkout     checkout.css      checkout.js
+pembayaran   pembayaran.css    pembayaran.js
+pesanan      pesanan.css       pesanan.js
+detail-pesanan detail-pesanan.css detail-pesanan.js
+profil       profil.css        profil.js
+login        login.css         login.js
+register     register.css      register.js
+
+File bersama:
+css/umum.css            navbar, footer, tombol, kartu produk, form
+js/data.js              data produk + fungsi bantu
+js/fungsi-keranjang.js  simpan / ubah keranjang
+js/fungsi-akun.js       akun, masuk (login, register, profil)
+js/fungsi-pesanan.js    pesanan, status, bank, ongkir
+js/layout.js            navbar dan footer otomatis
+
+Buka dengan index.html.
+
+
+HALAMAN ADMIN
+Masuk lewat admin-login.html  (email: admin@fitrashop.com, sandi: admin123)
+
+Halaman           CSS                  JS
+admin-login       admin-login.css      admin-login.js
+admin-pesanan     admin-pesanan.css    admin-pesanan.js     konfirmasi / tolak pembayaran
+admin-katalog     admin-katalog.css    admin-katalog.js     tambah, ubah, hapus pakaian + stok
+admin-pengiriman  admin-pengiriman.css admin-pengiriman.js  estimasi, ongkir, status pesanan
+admin-laporan     admin-laporan.css    admin-laporan.js     rekap penjualan
+admin-profil      admin-profil.css     admin-profil.js
+
+File bersama admin:
+css/admin-umum.css   sidebar, bar atas, tab, dialog
+js/fungsi-admin.js   login admin, profil, bantuan
+js/admin-layout.js   sidebar dan bar atas otomatis
+
+Cara kerja:
+- Semua data disimpan di localStorage browser (belum ada server).
+- Perubahan admin (produk, stok, estimasi, status) langsung terbaca halaman pelanggan
+  di browser yang sama. Untuk beda perangkat nanti perlu backend / database.

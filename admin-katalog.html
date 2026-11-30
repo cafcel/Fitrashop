@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog & Stok - Admin FITRA SHOP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/umum.css">
+  <link rel="stylesheet" href="css/admin-umum.css">
+  <link rel="stylesheet" href="css/admin-katalog.css">
+</head>
+<body data-menu="katalog">
+  <div class="admin-app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="admin-isi">
+      <header class="topbar" id="topbar"></header>
+      <main class="admin-main">
+        <div class="kepala-halaman">
+          <div>
+            <p class="eyebrow">Panel Admin</p>
+            <h1>Katalog & Stok Produk</h1>
+            <p>Tambah, ubah, atau hapus pakaian. Perubahan langsung tampil di katalog website.</p>
+          </div>
+          <button type="button" class="tombol tombol-hitam tombol-s" id="tambah-produk">+ Tambah Pakaian</button>
+        </div>
+
+        <div class="tab-admin" id="tab-kategori"></div>
+
+        <div class="tabel-bungkus">
+          <table class="tabel-produk">
+            <thead>
+              <tr><th>Pakaian</th><th>Kategori</th><th>Harga</th><th>Stok</th><th>Kondisi</th><th>Aksi</th></tr>
+            </thead>
+            <tbody id="isi-tabel"></tbody>
+          </table>
+        </div>
+        <div class="kosong-admin" id="produk-kosong" hidden>Pakaian tidak ditemukan.</div>
+  </main>
+    </div>
+  </div>
+
+  <div class="modal" id="modal-produk" hidden>
+    <form class="modal-isi lebar" id="form-produk" novalidate>
+      <h2 id="judul-form">Tambah Pakaian</h2>
+      <div class="field">
+        <label for="f-nama">Nama pakaian</label>
+        <input type="text" id="f-nama" placeholder="Contoh: Kemeja Linen Putih">
+        <p class="pesan-error"></p>
+      </div>
+      <div class="dua-kolom-a">
+        <div class="field">
+          <label for="f-kategori">Kategori</label>
+          <select id="f-kategori"></select>
+          <p class="pesan-error"></p>
+        </div>
+        <div class="field">
+          <label for="f-label">Jenis</label>
+          <input type="text" id="f-label" placeholder="Contoh: Kemeja Pria">
+          <p class="pesan-error"></p>
+        </div>
+      </div>
+      <div class="tiga-kolom-a">
+        <div class="field">
+          <label for="f-harga">Harga (Rp)</label>
+          <input type="number" id="f-harga" min="0" placeholder="150000">
+          <p class="pesan-error"></p>
+        </div>
+        <div class="field">
+          <label for="f-asli">Harga coret (opsional)</label>
+          <input type="number" id="f-asli" min="0" placeholder="200000">
+          <p class="pesan-error"></p>
+        </div>
+        <div class="field">
+          <label for="f-stok">Stok</label>
+          <input type="number" id="f-stok" min="0" placeholder="10">
+          <p class="pesan-error"></p>
+        </div>
+      </div>
+      <div class="dua-kolom-a">
+        <div class="field">
+          <label for="f-bahan">Bahan</label>
+          <input type="text" id="f-bahan" placeholder="Contoh: Katun Tebal">
+          <p class="pesan-error"></p>
+        </div>
+        <div class="field">
+          <label for="f-ukuran">Set ukuran</label>
+          <select id="f-ukuran"></select>
+        </div>
+      </div>
+      <div class="field">
+        <label>Warna tersedia</label>
+        <div class="pilih-warna" id="f-warna"></div>
+        <p class="pesan-error" id="error-warna"></p>
+      </div>
+      <div class="field">
+        <label for="f-foto">Foto pakaian</label>
+        <div class="baris-foto">
+          <img id="f-pratinjau" alt="" hidden>
+          <input type="file" id="f-foto" accept="image/*">
+        </div>
+        <p class="pesan-error" id="error-foto"></p>
+      </div>
+      <div class="field">
+        <label for="f-deskripsi">Deskripsi</label>
+        <textarea id="f-deskripsi" rows="3" placeholder="Jelaskan bahan, potongan, dan kegunaan pakaian"></textarea>
+        <p class="pesan-error"></p>
+      </div>
+      <div class="modal-aksi">
+        <button type="button" class="tombol tombol-garis tombol-s" data-tutup>Batal</button>
+        <button type="submit" class="tombol tombol-hitam tombol-s">Simpan</button>
+      </div>
+    </form>
+  </div>
+
+  <div class="modal" id="modal-hapus" hidden>
+    <div class="modal-isi">
+      <h2>Hapus Pakaian?</h2>
+      <p class="sub" id="hapus-info"></p>
+      <div class="modal-aksi">
+        <button type="button" class="tombol tombol-garis tombol-s" data-tutup>Batal</button>
+        <button type="button" class="tombol tombol-hitam tombol-s" id="ya-hapus">Ya, Hapus</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/fungsi-pesanan.js"></script>
+  <script src="js/fungsi-admin.js"></script>
+  <script src="js/admin-layout.js"></script>
+  <script src="js/admin-katalog.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pesanan Masuk - Admin FITRA SHOP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/umum.css">
+  <link rel="stylesheet" href="css/admin-umum.css">
+  <link rel="stylesheet" href="css/admin-pesanan.css">
+</head>
+<body data-menu="pesanan">
+  <div class="admin-app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="admin-isi">
+      <header class="topbar" id="topbar"></header>
+      <main class="admin-main">
+        <div class="kepala-halaman">
+          <div>
+            <p class="eyebrow">Panel Admin</p>
+            <h1>Pesanan Masuk</h1>
+            <p>Periksa pembayaran pelanggan. Setelah dikonfirmasi, status pesanan di sisi pelanggan ikut berubah.</p>
+          </div>
+        </div>
+
+        <div class="tab-admin" id="tab-pesanan"></div>
+
+        <div class="grid-pesanan" id="grid-pesanan"></div>
+        <div class="kosong-admin" id="pesanan-kosong" hidden>Belum ada pesanan di bagian ini.</div>
+  </main>
+    </div>
+  </div>
+
+  <div class="modal" id="modal-tolak" hidden>
+    <div class="modal-isi">
+      <h2>Tolak Pembayaran</h2>
+      <p class="sub" id="tolak-info"></p>
+      <div class="field">
+        <label for="alasan">Alasan (akan dilihat pelanggan)</label>
+        <textarea id="alasan" rows="3" placeholder="Contoh: Nominal transfer tidak sesuai"></textarea>
+        <p class="pesan-error" id="error-alasan"></p>
+      </div>
+      <div class="modal-aksi">
+        <button type="button" class="tombol tombol-garis tombol-s" data-tutup>Batal</button>
+        <button type="button" class="tombol tombol-hitam tombol-s" id="kirim-tolak">Tolak Pembayaran</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/fungsi-pesanan.js"></script>
+  <script src="js/fungsi-admin.js"></script>
+  <script src="js/admin-layout.js"></script>
+  <script src="js/admin-pesanan.js"></script>
+</body>
+</html>

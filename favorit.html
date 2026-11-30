@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Favorit Saya - FITRA SHOP</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/umum.css">
+  <link rel="stylesheet" href="css/favorit.css">
+</head>
+<body class="halaman-dalam">
+
+  <main class="wadah favorit">
+    <div class="favorit-atas">
+      <h1 class="judul-halaman">Favorit Saya</h1>
+      <p id="jumlah-favorit"></p>
+    </div>
+
+    <div class="grid-produk grid-katalog" id="grid-favorit"></div>
+
+    <div class="favorit-kosong" id="favorit-kosong" hidden>
+      <svg class="ikon"><use href="#ikon-hati"/></svg>
+      <p>Belum ada pakaian favorit.</p>
+      <small>Tekan ikon hati pada pakaian yang Anda suka.</small>
+      <a href="katalog.html" class="tombol tombol-hitam">Lihat Katalog</a>
+    </div>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/fungsi-keranjang.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/favorit.js"></script>
+</body>
+</html>

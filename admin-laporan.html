@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laporan - Admin FITRA SHOP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/umum.css">
+  <link rel="stylesheet" href="css/admin-umum.css">
+  <link rel="stylesheet" href="css/admin-laporan.css">
+</head>
+<body data-menu="laporan">
+  <div class="admin-app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="admin-isi">
+      <header class="topbar" id="topbar"></header>
+      <main class="admin-main">
+        <div class="kepala-halaman">
+          <div>
+            <p class="eyebrow">Panel Admin</p>
+            <h1>Laporan</h1>
+            <p>Rekap penjualan dari pesanan yang pembayarannya sudah dikonfirmasi.</p>
+          </div>
+        </div>
+
+        <div class="ringkas-laporan" id="ringkas-laporan"></div>
+
+        <div class="dua-laporan">
+          <section class="kartu-a">
+            <h2>Pendapatan 7 Hari Terakhir</h2>
+            <p class="sub">Dihitung dari tanggal pembayaran dikonfirmasi.</p>
+            <div class="grafik" id="grafik-hari"></div>
+          </section>
+          <section class="kartu-a">
+            <h2>Penjualan per Kategori</h2>
+            <p class="sub">Jumlah pakaian terjual.</p>
+            <div id="grafik-kategori"></div>
+          </section>
+        </div>
+
+        <div class="dua-laporan">
+          <section class="kartu-a">
+            <h2>Pakaian Terlaris</h2>
+            <p class="sub">Berdasarkan jumlah terjual.</p>
+            <ol class="daftar-laporan" id="terlaris"></ol>
+          </section>
+          <section class="kartu-a">
+            <h2>Perlu Restock</h2>
+            <p class="sub">Stok 5 pcs atau kurang.</p>
+            <ul class="daftar-laporan" id="menipis"></ul>
+          </section>
+        </div>
+  </main>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/fungsi-pesanan.js"></script>
+  <script src="js/fungsi-admin.js"></script>
+  <script src="js/admin-layout.js"></script>
+  <script src="js/admin-laporan.js"></script>
+</body>
+</html>
